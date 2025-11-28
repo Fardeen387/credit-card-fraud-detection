@@ -24,13 +24,13 @@ The main goal is to maximize **Recall for the fraud class**, while maintaining a
 credit-card-fraud-detection/
 │
 ├── src/
-│   └── credit_card_fraud_improved.py        # Main ML pipeline code
+│   └── credit_card_fraud_improved.py        
 │
 ├── notebooks/
-│   └── credit_card_fraud.ipynb              # EDA + modelling notebook (optional)
+│   └── credit_card_fraud.ipynb              
 │
 ├── models/
-│   └── fraud_pipeline_smote_rf.joblib        # Saved model (optional)
+│   └── fraud_pipeline_smote_rf.joblib        
 │
 ├── requirements.txt
 └── README.md
